@@ -1,0 +1,56 @@
+# All text uses MiniMessage formatting: https://docs.advntr.dev/minimessage/format.html
+# Placeholders such as <player> and <hearts> are filled in by the plugin.
+# The style is intentionally quiet: no bold headers, no title spam, no gradients.
+
+prefix: "<dark_gray>[<#ff7b72>Hearts<dark_gray>] <gray>"
+
+hud:
+  hearts: "<gray><hearts> / <max> hearts</gray>"
+
+eliminated:
+  broadcast: "<white><victim></white> <gray>lost a heart to <white><killer></white>. <white><hearts></white> left - head and heart dropped.</gray>"
+  final-broadcast: "<white><victim></white> <gray>lost their last heart to <white><killer></white>. Only the final head can revive them.</gray>"
+  login: "<#ff7b72>You have been eliminated.</#ff7b72>\n<gray>Get your head placed to be revived, or ask an admin.</gray>"
+  login-final: "<#ff7b72>You have no hearts left.</#ff7b72>\n<gray>Only your final head or an admin can revive you.</gray>"
+  ban-reason: "<#ff7b72>Eliminated.</#ff7b72> <gray>Get your head placed to be revived, or ask an admin.</gray>"
+  final-ban-reason: "<#ff7b72>No hearts left.</#ff7b72> <gray>Only your final head or an admin can revive you.</gray>"
+
+revive:
+  broadcast: "<white><victim></white> <gray>was revived by <white><reviver></white>.</gray>"
+  final-broadcast: "<white><victim></white> <gray>returned through their final head, placed by <white><reviver></white>.</gray>"
+  admin: "<white><victim></white> <gray>was revived by an admin.</gray>"
+  still-banned: "<white><victim></white> <gray>was revived, but another ban still keeps them out.</gray>"
+  joined: "<gray>You were revived.</gray>"
+
+heads:
+  invalid: "<gray>This head can no longer revive <white><victim></white>.</gray>"
+  final-required: "<gray>Only the final head can revive <white><victim></white> now.</gray>"
+
+heart:
+  consumed: "<gray>Heart absorbed. Now at <white><hearts></white>.</gray>"
+  full: "<gray>Already at <white><max></white> hearts.</gray>"
+  received: "<gray>Received Heart items: <white><amount></white>.</gray>"
+
+command:
+  no-permission: "You do not have permission to use this command."
+  player-only: "<gray>Only players can use this.</gray>"
+  unknown-player: "<gray>No known player named <white><player></white>.</gray>"
+  not-eliminated: "<white><player></white> <gray>is not eliminated.</gray>"
+  revive-first: "<gray>Revive <white><player></white> before changing their hearts.</gray>"
+  invalid-number: "<gray>Enter a number from <white><min></white> to <white><max></white>.</gray>"
+  hearts-min: "<gray><white><player></white> cannot go below <white>1</white> heart while alive.</gray>"
+  hearts-max: "<gray><white><player></white> is already at <white><max></white> hearts.</gray>"
+  hearts-set: "<gray><white><player></white> now has <white><hearts></white> hearts.</gray>"
+  hearts-added: "<gray><white><player></white> gained <white><amount></white> - now <white><hearts></white>.</gray>"
+  hearts-removed: "<gray><white><player></white> lost <white><amount></white> - now <white><hearts></white>.</gray>"
+  revived: "<gray>Revived <white><player></white>.</gray>"
+  gave-head: "<gray>Gave you the current head for <white><player></white>.</gray>"
+  inventory-full: "<dark_gray>Inventory full - the rest was dropped at your feet.</dark_gray>"
+  target-online: "<white><player></white> <gray>must be online to receive items.</gray>"
+  gave-heart: "<gray>Gave <white><player></white> Heart items: <white><amount></white>.</gray>"
+  reloaded: "<gray>Configuration reloaded.</gray>"
+
+info:
+  alive: "<white><player></white> <gray>has <white><hearts></white>/<white><max></white> hearts and is alive.</gray>"
+  eliminated: "<white><player></white> <gray>is eliminated with <white><hearts></white> hearts left. Place their head to revive them.</gray>"
+  final: "<white><player></white> <gray>has no hearts left. Only their final head or an admin can revive them.</gray>"

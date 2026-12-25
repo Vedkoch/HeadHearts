@@ -1,0 +1,24 @@
+name: HeadHearts
+version: '1.0.0'
+main: dev.headhearts.HeadHeartsPlugin
+api-version: '1.21.11'
+description: Lifesteal and HeadSteal combined - steal hearts, drop heads, revive with a price.
+author: HeadHearts
+website: https://papermc.io
+
+commands:
+  hearts:
+    description: View hearts and open the Hearts menu.
+    usage: /hearts [player|help]
+    aliases: [heart]
+  hha:
+    description: HeadHearts administrator commands and menu.
+    usage: /hha [help]
+    aliases: [headheartsadmin]
+    permission: headhearts.admin
+    permission-message: "&7You do not have permission to use this command."
+
+permissions:
+  headhearts.admin:
+    description: Use administrator commands and menus for HeadHearts.
+    default: op

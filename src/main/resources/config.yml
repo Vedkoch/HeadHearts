@@ -1,0 +1,19 @@
+# HeadHearts configuration
+
+hearts:
+  # Hearts every new player starts with.
+  starting: 10
+  # Highest possible heart count.
+  maximum: 20
+  # Hearts a player returns with after their final head is placed.
+  final-revive: 1
+  # Hearts an admin revive restores when a player has no hearts left.
+  admin-revive: 1
+
+heart-item:
+  # Item used for the Heart drop. Keep it a simple item, not a block or tool.
+  material: RED_DYE
+  # Set to -1 to disable custom model data.
+  custom-model-data: 1001
+  # Adds the subtle enchantment glint.
+  glint: true
