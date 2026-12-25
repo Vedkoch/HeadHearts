@@ -91,3 +91,7 @@ Feedback for actions uses chat or the action bar, never titles.
 7. Kill `Victim` until 0 hearts: only a Final Head drops, and only that head or `/hha revive` / the admin menu can bring them back.
 8. Check `/hha` menus: lists, detail buttons, Add/Remove heart, Give head, Give Heart, Reload.
 9. Die to a non-PvP cause (fall, mob, `/kill`): no heart loss, no elimination.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
